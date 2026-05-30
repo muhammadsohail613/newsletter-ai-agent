@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.DS_Store
+newsletter_draft.txt
+*.txt
+!requirements.txt
